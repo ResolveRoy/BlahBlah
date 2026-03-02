@@ -1,0 +1,249 @@
+{
+  "id": "dnd-forge-artificer",
+  "title": "Eberron: Forge of the Artificer",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "url": "https://foundryvtt.com/packages/dnd-forge-artificer",
+  "description": "",
+  "esmodules": [
+    "scripts/dnd-forge-artificer.mjs"
+  ],
+  "styles": [
+    "efa.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json",
+      "flags": {}
+    }
+  ],
+  "media": [
+    {
+      "type": "setup",
+      "url": "modules/dnd-forge-artificer/assets/journal-art/cover.webp",
+      "loop": false
+    }
+  ],
+  "authors": [
+    {
+      "name": "Andrew Clayton",
+      "discord": "Atropos",
+      "url": "https://foundryvtt.com"
+    },
+    {
+      "name": "Kim Mantas",
+      "discord": "fyorl",
+      "url": "https://foundryvtt.com"
+    },
+    {
+      "name": "Jeff Hitchcock"
+    },
+    {
+      "name": "Clayton Thomson"
+    },
+    {
+      "name": "Matthew Haentschke",
+      "discord": "badgerwerks"
+    },
+    {
+      "name": "Matt Ryan",
+      "discord": "mattexdee",
+      "url": "https://foundryvtt.com"
+    }
+  ],
+  "packs": [
+    {
+      "name": "book",
+      "label": "Book",
+      "path": "packs/book",
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "dnd5e",
+      "flags": {
+        "dnd5e": {
+          "display": "table-of-contents"
+        }
+      }
+    },
+    {
+      "name": "options",
+      "label": "Character Options",
+      "path": "packs/options",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "dnd5e",
+      "flags": {
+        "dnd5e": {
+          "soring": "m",
+          "types": [
+            "class",
+            "subclass",
+            "feat",
+            "background",
+            "race",
+            "spell"
+          ]
+        }
+      }
+    },
+    {
+      "name": "bastions",
+      "label": "Bastions",
+      "path": "packs/bastions",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "dnd5e",
+      "flags": {
+        "dnd5e": {
+          "types": [
+            "facility"
+          ]
+        }
+      }
+    },
+    {
+      "name": "items",
+      "label": "Items",
+      "path": "packs/items",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "dnd5e",
+      "flags": {
+        "dnd5e": {
+          "types": [
+            "equipment",
+            "weapon"
+          ]
+        }
+      }
+    },
+    {
+      "name": "tables",
+      "label": "Tables",
+      "path": "packs/tables",
+      "type": "RollTable",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "dnd5e",
+      "flags": {}
+    },
+    {
+      "name": "actors",
+      "label": "Actors",
+      "path": "packs/actors",
+      "type": "Actor",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "dnd5e",
+      "flags": {
+        "dnd5e": {
+          "types": [
+            "npc",
+            "vehicle"
+          ]
+        }
+      }
+    },
+    {
+      "name": "scenes",
+      "label": "Scenes",
+      "path": "packs/scenes",
+      "type": "Scene",
+      "ownership": {
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "adventures",
+      "label": "Adventures",
+      "path": "packs/adventures",
+      "type": "Adventure",
+      "system": "dnd5e",
+      "ownership": {
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Eberron: Forge of the Artificer",
+      "color": "#d0661c",
+      "sorting": "m",
+      "packs": [
+        "book",
+        "actors",
+        "options",
+        "bastions",
+        "items",
+        "tables",
+        "scenes",
+        "adventures"
+      ]
+    }
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "dnd5e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "5.2.2"
+        }
+      }
+    ]
+  },
+  "changelog": "https://github.com/foundryvtt/foundryvtt-premium-content/discussions?discussions_q=label%3Adnd-forge-artificer",
+  "flags": {
+    "hotReload": false,
+    "tokenRingSubjectMappings": {
+      "modules/dnd-forge-artificer/assets/tokens/": "modules/dnd-forge-artificer/assets/subjects/"
+    },
+    "dnd5e": {
+      "sourceBooks": {
+        "EFA": "SOURCE.BOOK.EFA"
+      },
+      "spellLists": [
+        "Compendium.dnd-forge-artificer.book.JournalEntry.efaAppendixSpell.JournalEntryPage.Dp2aFjSL8LrfN6cv",
+        "Compendium.dnd-forge-artificer.book.JournalEntry.efaAppendixSpell.JournalEntryPage.PNVVlpEWX6lqiPRx",
+        "Compendium.dnd-forge-artificer.book.JournalEntry.efaAppendixSpell.JournalEntryPage.pGeIZei0f8kBreLE",
+        "Compendium.dnd-forge-artificer.book.JournalEntry.efaAppendixSpell.JournalEntryPage.xKyK1QLkRU4ZzW7E",
+        "Compendium.dnd-forge-artificer.book.JournalEntry.efaAppendixSpell.JournalEntryPage.oeMrObaPS0flsQBI",
+        "Compendium.dnd-forge-artificer.book.JournalEntry.efaAppendixSpell.JournalEntryPage.sb4gRcPFVd8rnzc4",
+        "Compendium.dnd-forge-artificer.book.JournalEntry.efaAppendixSpell.JournalEntryPage.nr3BTJVAARbgyStT",
+        "Compendium.dnd-forge-artificer.book.JournalEntry.efaAppendixSpell.JournalEntryPage.YgRELNwJqiH1zIZx",
+        "Compendium.dnd-forge-artificer.book.JournalEntry.efaAppendixSpell.JournalEntryPage.e4XhG1OSYugCLLfN",
+        "Compendium.dnd-forge-artificer.book.JournalEntry.efaAppendixSpell.JournalEntryPage.OH6g6acbqfx5onld",
+        "Compendium.dnd-forge-artificer.book.JournalEntry.efaAppendixSpell.JournalEntryPage.GlSFMtGgHndCC3MD",
+        "Compendium.dnd-forge-artificer.book.JournalEntry.efaAppendixSpell.JournalEntryPage.0127fM4LxA8GdLqR",
+        "Compendium.dnd-forge-artificer.book.JournalEntry.efaAppendixSpell.JournalEntryPage.O9BEyqJYH9w1al6E",
+        "Compendium.dnd-forge-artificer.book.JournalEntry.efaAppendixSpell.JournalEntryPage.diuML91MmT7oJSkb",
+        "Compendium.dnd-forge-artificer.book.JournalEntry.efaAppendixSpell.JournalEntryPage.XyHhtCwZXkNtZu8R",
+        "Compendium.dnd-forge-artificer.book.JournalEntry.efaAppendixSpell.JournalEntryPage.w2tU3wMWi7lyk5WX",
+        "Compendium.dnd-forge-artificer.book.JournalEntry.efaAppendixSpell.JournalEntryPage.iT1OWKfW0zRk5O5l"
+      ]
+    }
+  },
+  "protected": false,
+  "manifest": "https://r2.foundryvtt.com/packages-public/dnd-forge-artificer/module.json"
+}
